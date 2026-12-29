@@ -1,0 +1,8 @@
+NAME
+    newfstatat
+DESCRIPTION
+    Read file metadata such as size, ownership and permissions.
+CATEGORY
+    Files
+ARGUMENTS
+    int dfd, const char __user *filename, struct stat __user *statbuf, int flag

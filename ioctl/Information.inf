@@ -1,0 +1,8 @@
+NAME
+    ioctl
+DESCRIPTION
+    Request a device-specific or descriptor-specific operation.
+CATEGORY
+    Communication
+ARGUMENTS
+    unsigned int fd, unsigned int cmd, unsigned long arg

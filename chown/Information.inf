@@ -1,0 +1,8 @@
+NAME
+    chown
+DESCRIPTION
+    Change ownership of a filesystem entry.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *filename, uid_t user, gid_t group

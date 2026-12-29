@@ -1,0 +1,6 @@
+NAME
+    getegid
+DESCRIPTION
+    Read group identifiers of this process.
+CATEGORY
+    Processes

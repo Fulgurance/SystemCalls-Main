@@ -1,0 +1,8 @@
+NAME
+    exit
+DESCRIPTION
+    End the calling thread.
+CATEGORY
+    Processes
+ARGUMENTS
+    int error_code

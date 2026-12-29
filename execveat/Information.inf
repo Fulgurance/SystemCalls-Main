@@ -1,0 +1,8 @@
+NAME
+    execveat
+DESCRIPTION
+    Replace the running program with another executable.
+CATEGORY
+    Processes
+ARGUMENTS
+    int dfd, const char __user *filename, const char __user *const __user *argv, const char __user *const __user *envp, int flags

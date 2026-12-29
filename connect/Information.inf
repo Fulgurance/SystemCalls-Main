@@ -1,0 +1,8 @@
+NAME
+    connect
+DESCRIPTION
+    Request a connection to a socket address.
+CATEGORY
+    Communication
+ARGUMENTS
+    int, struct sockaddr __user *, int

@@ -1,0 +1,8 @@
+NAME
+    getcwd
+DESCRIPTION
+    Report the current working directory.
+CATEGORY
+    Files
+ARGUMENTS
+    char __user *buf, unsigned long size

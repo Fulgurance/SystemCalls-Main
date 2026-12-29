@@ -1,0 +1,8 @@
+NAME
+    renameat
+DESCRIPTION
+    Change the name or location of a filesystem entry.
+CATEGORY
+    Files
+ARGUMENTS
+    int olddfd, const char __user * oldname, int newdfd, const char __user * newname

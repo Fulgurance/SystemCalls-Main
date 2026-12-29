@@ -1,0 +1,8 @@
+NAME
+    dup
+DESCRIPTION
+    Duplicate a file descriptor.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fildes

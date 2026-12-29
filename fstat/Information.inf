@@ -1,0 +1,8 @@
+NAME
+    fstat
+DESCRIPTION
+    Read file metadata such as size, ownership and permissions.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, struct __old_kernel_stat __user *statbuf

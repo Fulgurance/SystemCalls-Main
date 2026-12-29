@@ -1,0 +1,8 @@
+NAME
+    getrusage
+DESCRIPTION
+    Report resource or CPU usage.
+CATEGORY
+    Processes
+ARGUMENTS
+    int who, struct rusage __user *ru

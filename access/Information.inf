@@ -1,0 +1,8 @@
+NAME
+    access
+DESCRIPTION
+    Test whether a path exists or access is permitted.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *filename, int mode

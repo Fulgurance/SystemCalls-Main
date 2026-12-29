@@ -1,0 +1,8 @@
+NAME
+    mknod
+DESCRIPTION
+    Create a filesystem node such as a named pipe.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *filename, umode_t mode, unsigned dev

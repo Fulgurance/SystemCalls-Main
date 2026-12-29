@@ -1,0 +1,8 @@
+NAME
+    tgkill
+DESCRIPTION
+    Send a signal to a process or thread.
+CATEGORY
+    Processes
+ARGUMENTS
+    pid_t tgid, pid_t pid, int sig

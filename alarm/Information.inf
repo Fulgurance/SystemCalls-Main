@@ -1,0 +1,8 @@
+NAME
+    alarm
+DESCRIPTION
+    Schedule a timer signal.
+CATEGORY
+    System
+ARGUMENTS
+    unsigned int seconds

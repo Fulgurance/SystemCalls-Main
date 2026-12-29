@@ -1,0 +1,8 @@
+NAME
+    prlimit64
+DESCRIPTION
+    Query resource limits and, for prlimit64, optionally change them.
+CATEGORY
+    Processes
+ARGUMENTS
+    pid_t pid, unsigned int resource, const struct rlimit64 __user *new_rlim, struct rlimit64 __user *old_rlim

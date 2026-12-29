@@ -1,0 +1,8 @@
+NAME
+    accept4
+DESCRIPTION
+    Accept an incoming connection.
+CATEGORY
+    Communication
+ARGUMENTS
+    int, struct sockaddr __user *, int __user *, int

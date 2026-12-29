@@ -1,0 +1,6 @@
+NAME
+    mmap
+DESCRIPTION
+    Map memory or part of a file into the current process.
+CATEGORY
+    Memory

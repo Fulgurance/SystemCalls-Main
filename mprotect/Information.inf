@@ -1,0 +1,8 @@
+NAME
+    mprotect
+DESCRIPTION
+    Change whether memory pages can be read, written or executed.
+CATEGORY
+    Memory
+ARGUMENTS
+    unsigned long start, size_t len, unsigned long prot

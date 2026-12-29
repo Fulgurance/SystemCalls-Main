@@ -1,0 +1,8 @@
+NAME
+    prctl
+DESCRIPTION
+    Query or change process or thread attributes.
+CATEGORY
+    Processes
+ARGUMENTS
+    int option, unsigned long arg2, unsigned long arg3, unsigned long arg4, unsigned long arg5

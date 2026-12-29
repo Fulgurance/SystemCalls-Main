@@ -1,0 +1,8 @@
+NAME
+    select
+DESCRIPTION
+    Wait for file descriptors to become ready.
+CATEGORY
+    Communication
+ARGUMENTS
+    int n, fd_set __user *inp, fd_set __user *outp, fd_set __user *exp, struct __kernel_old_timeval __user *tvp

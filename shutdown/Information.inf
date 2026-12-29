@@ -1,0 +1,8 @@
+NAME
+    shutdown
+DESCRIPTION
+    Disable reading or writing on a socket.
+CATEGORY
+    Communication
+ARGUMENTS
+    int, int

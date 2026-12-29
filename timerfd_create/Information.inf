@@ -1,0 +1,8 @@
+NAME
+    timerfd_create
+DESCRIPTION
+    Create a timer that reports through a file descriptor.
+CATEGORY
+    System
+ARGUMENTS
+    int clockid, int flags

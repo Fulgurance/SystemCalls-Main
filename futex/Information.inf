@@ -1,0 +1,8 @@
+NAME
+    futex
+DESCRIPTION
+    Wait or wake threads using a shared memory word.
+CATEGORY
+    Processes
+ARGUMENTS
+    u32 __user *uaddr, int op, u32 val, const struct __kernel_timespec __user *utime, u32 __user *uaddr2, u32 val3

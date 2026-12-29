@@ -1,0 +1,8 @@
+NAME
+    inotify_rm_watch
+DESCRIPTION
+    Stop watching a path.
+CATEGORY
+    Files
+ARGUMENTS
+    int fd, __s32 wd

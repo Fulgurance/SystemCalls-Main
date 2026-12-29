@@ -1,0 +1,8 @@
+NAME
+    write
+DESCRIPTION
+    Write bytes to an open file or pipe.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, const char __user *buf, size_t count

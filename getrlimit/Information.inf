@@ -1,0 +1,8 @@
+NAME
+    getrlimit
+DESCRIPTION
+    Query resource limits and, for prlimit64, optionally change them.
+CATEGORY
+    Processes
+ARGUMENTS
+    unsigned int resource, struct rlimit __user *rlim

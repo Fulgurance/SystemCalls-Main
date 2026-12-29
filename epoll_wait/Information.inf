@@ -1,0 +1,8 @@
+NAME
+    epoll_wait
+DESCRIPTION
+    Wait for file descriptors to become ready.
+CATEGORY
+    Communication
+ARGUMENTS
+    int epfd, struct epoll_event __user *events, int maxevents, int timeout

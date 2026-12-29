@@ -1,0 +1,8 @@
+NAME
+    setpgid
+DESCRIPTION
+    Assign a process to a process group.
+CATEGORY
+    Processes
+ARGUMENTS
+    pid_t pid, pid_t pgid

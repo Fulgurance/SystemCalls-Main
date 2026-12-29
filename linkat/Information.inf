@@ -1,0 +1,8 @@
+NAME
+    linkat
+DESCRIPTION
+    Add another name for the same file.
+CATEGORY
+    Files
+ARGUMENTS
+    int olddfd, const char __user *oldname, int newdfd, const char __user *newname, int flags

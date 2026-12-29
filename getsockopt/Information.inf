@@ -1,0 +1,8 @@
+NAME
+    getsockopt
+DESCRIPTION
+    Read a socket option.
+CATEGORY
+    Communication
+ARGUMENTS
+    int fd, int level, int optname, char __user *optval, int __user *optlen

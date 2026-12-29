@@ -1,0 +1,8 @@
+NAME
+    pwritev
+DESCRIPTION
+    Write at a chosen file offset without moving the current position.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned long fd, const struct iovec __user *vec, unsigned long vlen, unsigned long pos_l, unsigned long pos_h

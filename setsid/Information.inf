@@ -1,0 +1,6 @@
+NAME
+    setsid
+DESCRIPTION
+    Start a new session.
+CATEGORY
+    Processes

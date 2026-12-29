@@ -1,0 +1,8 @@
+NAME
+    setitimer
+DESCRIPTION
+    Schedule a timer signal.
+CATEGORY
+    System
+ARGUMENTS
+    int which, struct __kernel_old_itimerval __user *value, struct __kernel_old_itimerval __user *ovalue

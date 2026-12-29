@@ -1,0 +1,6 @@
+NAME
+    sched_yield
+DESCRIPTION
+    Give another runnable task a chance to run.
+CATEGORY
+    Processes

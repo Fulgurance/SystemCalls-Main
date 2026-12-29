@@ -1,0 +1,8 @@
+NAME
+    madvise
+DESCRIPTION
+    Tell the kernel how memory pages will be used.
+CATEGORY
+    Memory
+ARGUMENTS
+    unsigned long start, size_t len, int behavior

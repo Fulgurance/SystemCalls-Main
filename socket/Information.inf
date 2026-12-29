@@ -1,0 +1,12 @@
+NAME
+    socket
+DESCRIPTION
+    Create an endpoint for communication.
+CATEGORY
+    Communication
+ARGUMENTS
+    int, int, int
+EXAMPLES
+    Local tools can communicate with an AF_UNIX socket.
+RELATED
+    socketpair

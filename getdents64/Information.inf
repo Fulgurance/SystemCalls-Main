@@ -1,0 +1,8 @@
+NAME
+    getdents64
+DESCRIPTION
+    List entries in an open directory.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, struct linux_dirent64 __user *dirent, unsigned int count

@@ -1,0 +1,8 @@
+NAME
+    copy_file_range
+DESCRIPTION
+    Copy bytes between files inside the kernel.
+CATEGORY
+    Files
+ARGUMENTS
+    int fd_in, loff_t __user *off_in, int fd_out, loff_t __user *off_out, size_t len, unsigned int flags

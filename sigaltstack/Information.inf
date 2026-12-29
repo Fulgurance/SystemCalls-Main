@@ -1,0 +1,8 @@
+NAME
+    sigaltstack
+DESCRIPTION
+    Configure an alternate stack for signal handling.
+CATEGORY
+    Processes
+ARGUMENTS
+    const struct sigaltstack __user *uss, struct sigaltstack __user *uoss

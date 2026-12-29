@@ -1,0 +1,8 @@
+NAME
+    setrlimit
+DESCRIPTION
+    Change resource limits.
+CATEGORY
+    Processes
+ARGUMENTS
+    unsigned int resource, struct rlimit __user *rlim

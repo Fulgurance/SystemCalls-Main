@@ -1,0 +1,8 @@
+NAME
+    sched_getaffinity
+DESCRIPTION
+    Find which processors may run a task.
+CATEGORY
+    Processes
+ARGUMENTS
+    pid_t pid, unsigned int len, unsigned long __user *user_mask_ptr

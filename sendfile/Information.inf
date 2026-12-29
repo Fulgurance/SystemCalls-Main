@@ -1,0 +1,8 @@
+NAME
+    sendfile
+DESCRIPTION
+    Transfer data from a file to another descriptor.
+CATEGORY
+    Files
+ARGUMENTS
+    int out_fd, int in_fd, off_t __user *offset, size_t count

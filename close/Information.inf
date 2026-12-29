@@ -1,0 +1,8 @@
+NAME
+    close
+DESCRIPTION
+    Release a file descriptor.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd

@@ -1,0 +1,8 @@
+NAME
+    getcpu
+DESCRIPTION
+    Identify the processor currently running this thread.
+CATEGORY
+    Processes
+ARGUMENTS
+    unsigned __user *cpu, unsigned __user *node, void __user *cache

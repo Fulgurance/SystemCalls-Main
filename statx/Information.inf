@@ -1,0 +1,8 @@
+NAME
+    statx
+DESCRIPTION
+    Read file metadata such as size, ownership and permissions.
+CATEGORY
+    Files
+ARGUMENTS
+    int dfd, const char __user *path, unsigned flags, unsigned mask, struct statx __user *buffer

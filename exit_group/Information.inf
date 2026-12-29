@@ -1,0 +1,8 @@
+NAME
+    exit_group
+DESCRIPTION
+    End all threads in the process.
+CATEGORY
+    Processes
+ARGUMENTS
+    int error_code

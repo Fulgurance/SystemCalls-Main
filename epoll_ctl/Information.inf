@@ -1,0 +1,8 @@
+NAME
+    epoll_ctl
+DESCRIPTION
+    Change which descriptors an event queue monitors.
+CATEGORY
+    Communication
+ARGUMENTS
+    int epfd, int op, int fd, struct epoll_event __user *event

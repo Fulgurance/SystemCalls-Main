@@ -1,0 +1,8 @@
+NAME
+    fchmod
+DESCRIPTION
+    Change file permission bits.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, umode_t mode

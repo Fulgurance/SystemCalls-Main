@@ -1,0 +1,6 @@
+NAME
+    getpid
+DESCRIPTION
+    Read the process ID or its parent ID.
+CATEGORY
+    Processes

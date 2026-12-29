@@ -1,0 +1,8 @@
+NAME
+    memfd_create
+DESCRIPTION
+    Create an anonymous memory-backed file.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *uname_ptr, unsigned int flags

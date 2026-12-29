@@ -1,0 +1,8 @@
+NAME
+    time
+DESCRIPTION
+    Read a clock value.
+CATEGORY
+    System
+ARGUMENTS
+    __kernel_old_time_t __user *tloc

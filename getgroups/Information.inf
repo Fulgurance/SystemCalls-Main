@@ -1,0 +1,8 @@
+NAME
+    getgroups
+DESCRIPTION
+    List supplementary groups.
+CATEGORY
+    Processes
+ARGUMENTS
+    int gidsetsize, gid_t __user *grouplist

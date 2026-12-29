@@ -1,0 +1,8 @@
+NAME
+    chmod
+DESCRIPTION
+    Change file permission bits.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *filename, umode_t mode

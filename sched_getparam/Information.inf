@@ -1,0 +1,8 @@
+NAME
+    sched_getparam
+DESCRIPTION
+    Read scheduling parameters for a task.
+CATEGORY
+    System
+ARGUMENTS
+    pid_t pid, struct sched_param __user *param

@@ -1,0 +1,8 @@
+NAME
+    fadvise64
+DESCRIPTION
+    Tell the kernel how a file will be accessed.
+CATEGORY
+    Files
+ARGUMENTS
+    int fd, loff_t offset, size_t len, int advice

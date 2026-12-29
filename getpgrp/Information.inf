@@ -1,0 +1,6 @@
+NAME
+    getpgrp
+DESCRIPTION
+    Read a process group ID.
+CATEGORY
+    Processes

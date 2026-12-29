@@ -1,0 +1,8 @@
+NAME
+    fsetxattr
+DESCRIPTION
+    Set one extended attribute.
+CATEGORY
+    Files
+ARGUMENTS
+    int fd, const char __user *name, const void __user *value, size_t size, int flags

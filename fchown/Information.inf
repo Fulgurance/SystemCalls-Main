@@ -1,0 +1,8 @@
+NAME
+    fchown
+DESCRIPTION
+    Change ownership of a filesystem entry.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, uid_t user, gid_t group

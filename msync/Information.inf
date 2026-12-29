@@ -1,0 +1,8 @@
+NAME
+    msync
+DESCRIPTION
+    Flush changes in a shared mapping.
+CATEGORY
+    Memory
+ARGUMENTS
+    unsigned long start, size_t len, int flags

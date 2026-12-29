@@ -1,0 +1,8 @@
+NAME
+    sched_getscheduler
+DESCRIPTION
+    Query the scheduling policy.
+CATEGORY
+    Processes
+ARGUMENTS
+    pid_t pid

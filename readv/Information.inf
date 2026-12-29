@@ -1,0 +1,8 @@
+NAME
+    readv
+DESCRIPTION
+    Read bytes from an open file or pipe.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned long fd, const struct iovec __user *vec, unsigned long vlen

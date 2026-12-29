@@ -1,0 +1,8 @@
+NAME
+    sendmsg
+DESCRIPTION
+    Send messages through a socket.
+CATEGORY
+    Communication
+ARGUMENTS
+    int fd, struct user_msghdr __user *msg, unsigned flags

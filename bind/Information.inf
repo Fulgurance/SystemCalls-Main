@@ -1,0 +1,8 @@
+NAME
+    bind
+DESCRIPTION
+    Assign a local address to a socket.
+CATEGORY
+    Communication
+ARGUMENTS
+    int, struct sockaddr __user *, int

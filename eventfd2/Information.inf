@@ -1,0 +1,8 @@
+NAME
+    eventfd2
+DESCRIPTION
+    Create a counter that can signal through a descriptor.
+CATEGORY
+    Communication
+ARGUMENTS
+    unsigned int count, int flags

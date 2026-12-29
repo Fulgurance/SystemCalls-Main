@@ -1,0 +1,8 @@
+NAME
+    fstatfs
+DESCRIPTION
+    Query the filesystem type and available space.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, struct statfs __user *buf

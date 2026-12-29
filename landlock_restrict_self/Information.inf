@@ -1,0 +1,8 @@
+NAME
+    landlock_restrict_self
+DESCRIPTION
+    Apply Landlock restrictions to the calling thread.
+CATEGORY
+    Processes
+ARGUMENTS
+    int ruleset_fd, __u32 flags

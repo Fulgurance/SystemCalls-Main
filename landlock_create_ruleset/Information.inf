@@ -1,0 +1,8 @@
+NAME
+    landlock_create_ruleset
+DESCRIPTION
+    Create a set of restrictions or query Landlock support.
+CATEGORY
+    Processes
+ARGUMENTS
+    const struct landlock_ruleset_attr __user *attr, size_t size, __u32 flags

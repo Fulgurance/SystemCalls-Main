@@ -1,0 +1,8 @@
+NAME
+    rt_sigaction
+DESCRIPTION
+    Inspect or change a signal handler.
+CATEGORY
+    Processes
+ARGUMENTS
+    int, const struct sigaction __user *, struct sigaction __user *, size_t

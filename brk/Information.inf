@@ -1,0 +1,8 @@
+NAME
+    brk
+DESCRIPTION
+    Change the end of the process heap.
+CATEGORY
+    Memory
+ARGUMENTS
+    unsigned long brk

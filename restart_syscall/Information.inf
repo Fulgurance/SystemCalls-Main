@@ -1,0 +1,6 @@
+NAME
+    restart_syscall
+DESCRIPTION
+    Resume certain interrupted kernel operations.
+CATEGORY
+    Processes

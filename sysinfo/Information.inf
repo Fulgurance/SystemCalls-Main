@@ -1,0 +1,8 @@
+NAME
+    sysinfo
+DESCRIPTION
+    Query system uptime, load and memory.
+CATEGORY
+    System
+ARGUMENTS
+    struct sysinfo __user *info

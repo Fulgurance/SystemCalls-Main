@@ -1,0 +1,8 @@
+NAME
+    openat2
+DESCRIPTION
+    Open a path and return a file descriptor.
+CATEGORY
+    Files
+ARGUMENTS
+    int dfd, const char __user *filename, struct open_how __user *how, size_t size

@@ -1,0 +1,8 @@
+NAME
+    removexattr
+DESCRIPTION
+    Remove an extended attribute.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *path, const char __user *name

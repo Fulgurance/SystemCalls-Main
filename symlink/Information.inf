@@ -1,0 +1,8 @@
+NAME
+    symlink
+DESCRIPTION
+    Create a symbolic link.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *old, const char __user *new

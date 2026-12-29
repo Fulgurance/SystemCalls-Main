@@ -1,0 +1,8 @@
+NAME
+    waitid
+DESCRIPTION
+    Wait for a child and retrieve its status.
+CATEGORY
+    Processes
+ARGUMENTS
+    int which, pid_t pid, struct siginfo __user *infop, int options, struct rusage __user *ru

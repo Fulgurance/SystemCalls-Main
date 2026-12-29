@@ -1,0 +1,8 @@
+NAME
+    kill
+DESCRIPTION
+    Send a signal to a process or thread.
+CATEGORY
+    Processes
+ARGUMENTS
+    pid_t pid, int sig

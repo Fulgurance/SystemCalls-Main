@@ -1,0 +1,8 @@
+NAME
+    rt_sigtimedwait
+DESCRIPTION
+    Wait for a signal.
+CATEGORY
+    Processes
+ARGUMENTS
+    const sigset_t __user *uthese, siginfo_t __user *uinfo, const struct __kernel_timespec __user *uts, size_t sigsetsize

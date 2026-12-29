@@ -1,0 +1,8 @@
+NAME
+    fgetxattr
+DESCRIPTION
+    Read one extended attribute.
+CATEGORY
+    Files
+ARGUMENTS
+    int fd, const char __user *name, void __user *value, size_t size

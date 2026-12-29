@@ -1,0 +1,8 @@
+NAME
+    faccessat2
+DESCRIPTION
+    Test whether a path exists or access is permitted.
+CATEGORY
+    Files
+ARGUMENTS
+    int dfd, const char __user *filename, int mode, int flags

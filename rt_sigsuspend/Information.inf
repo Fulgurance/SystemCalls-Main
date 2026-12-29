@@ -1,0 +1,8 @@
+NAME
+    rt_sigsuspend
+DESCRIPTION
+    Wait for a signal.
+CATEGORY
+    Processes
+ARGUMENTS
+    sigset_t __user *unewset, size_t sigsetsize

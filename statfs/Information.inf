@@ -1,0 +1,8 @@
+NAME
+    statfs
+DESCRIPTION
+    Query the filesystem type and available space.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user * path, struct statfs __user *buf

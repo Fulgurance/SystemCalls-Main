@@ -1,0 +1,8 @@
+NAME
+    clock_gettime
+DESCRIPTION
+    Read a clock value.
+CATEGORY
+    System
+ARGUMENTS
+    clockid_t which_clock, struct __kernel_timespec __user *tp

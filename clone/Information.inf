@@ -1,0 +1,8 @@
+NAME
+    clone
+DESCRIPTION
+    Create a task with selected resources shared.
+CATEGORY
+    Processes
+ARGUMENTS
+    unsigned long, unsigned long, int __user *, int __user *, unsigned long

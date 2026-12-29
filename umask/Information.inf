@@ -1,0 +1,8 @@
+NAME
+    umask
+DESCRIPTION
+    Set which permissions new files should omit.
+CATEGORY
+    Files
+ARGUMENTS
+    int mask

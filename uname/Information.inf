@@ -1,0 +1,8 @@
+NAME
+    uname
+DESCRIPTION
+    Read kernel and machine identification.
+CATEGORY
+    System
+ARGUMENTS
+    struct old_utsname __user *

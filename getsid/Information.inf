@@ -1,0 +1,8 @@
+NAME
+    getsid
+DESCRIPTION
+    Read a session ID.
+CATEGORY
+    Processes
+ARGUMENTS
+    pid_t pid

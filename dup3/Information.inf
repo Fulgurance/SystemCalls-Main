@@ -1,0 +1,8 @@
+NAME
+    dup3
+DESCRIPTION
+    Duplicate a file descriptor.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int oldfd, unsigned int newfd, int flags

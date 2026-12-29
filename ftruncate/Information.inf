@@ -1,0 +1,8 @@
+NAME
+    ftruncate
+DESCRIPTION
+    Change the length of a file.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, off_t length

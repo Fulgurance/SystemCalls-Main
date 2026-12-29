@@ -1,0 +1,8 @@
+NAME
+    times
+DESCRIPTION
+    Report resource or CPU usage.
+CATEGORY
+    Processes
+ARGUMENTS
+    struct tms __user *tbuf

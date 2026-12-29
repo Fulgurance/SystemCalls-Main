@@ -1,0 +1,8 @@
+NAME
+    llistxattr
+DESCRIPTION
+    List extended attribute names.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *path, char __user *list, size_t size

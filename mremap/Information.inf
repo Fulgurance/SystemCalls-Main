@@ -1,0 +1,8 @@
+NAME
+    mremap
+DESCRIPTION
+    Resize or relocate a memory mapping.
+CATEGORY
+    Memory
+ARGUMENTS
+    unsigned long addr, unsigned long old_len, unsigned long new_len, unsigned long flags, unsigned long new_addr

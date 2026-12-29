@@ -1,0 +1,8 @@
+NAME
+    set_tid_address
+DESCRIPTION
+    Register an address for thread exit notification.
+CATEGORY
+    Processes
+ARGUMENTS
+    int __user *tidptr

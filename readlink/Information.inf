@@ -1,0 +1,8 @@
+NAME
+    readlink
+DESCRIPTION
+    Read the destination stored in a symbolic link.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *path, char __user *buf, int bufsiz

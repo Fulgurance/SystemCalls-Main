@@ -1,0 +1,8 @@
+NAME
+    gettimeofday
+DESCRIPTION
+    Read a clock value.
+CATEGORY
+    System
+ARGUMENTS
+    struct __kernel_old_timeval __user *tv, struct timezone __user *tz

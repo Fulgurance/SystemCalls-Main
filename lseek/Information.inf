@@ -1,0 +1,8 @@
+NAME
+    lseek
+DESCRIPTION
+    Change the current position in an open file.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, off_t offset, unsigned int whence

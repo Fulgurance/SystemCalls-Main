@@ -1,0 +1,8 @@
+NAME
+    ppoll
+DESCRIPTION
+    Wait for file descriptors to become ready.
+CATEGORY
+    Communication
+ARGUMENTS
+    struct pollfd __user *, unsigned int, struct __kernel_timespec __user *, const sigset_t __user *, size_t

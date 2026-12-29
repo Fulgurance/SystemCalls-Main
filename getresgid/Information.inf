@@ -1,0 +1,8 @@
+NAME
+    getresgid
+DESCRIPTION
+    Read group identifiers of this process.
+CATEGORY
+    Processes
+ARGUMENTS
+    gid_t __user *rgid, gid_t __user *egid, gid_t __user *sgid

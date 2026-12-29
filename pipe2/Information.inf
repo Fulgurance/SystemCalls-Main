@@ -1,0 +1,8 @@
+NAME
+    pipe2
+DESCRIPTION
+    Create a pipe with separate read and write descriptors.
+CATEGORY
+    Communication
+ARGUMENTS
+    int __user *fildes, int flags

@@ -1,0 +1,8 @@
+NAME
+    creat
+DESCRIPTION
+    Create a file or truncate an existing one for writing.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *pathname, umode_t mode

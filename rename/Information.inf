@@ -1,0 +1,8 @@
+NAME
+    rename
+DESCRIPTION
+    Change the name or location of a filesystem entry.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *oldname, const char __user *newname

@@ -1,0 +1,8 @@
+NAME
+    pwrite64
+DESCRIPTION
+    Write at a chosen file offset without moving the current position.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, const char __user *buf, size_t count, loff_t pos

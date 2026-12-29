@@ -1,0 +1,8 @@
+NAME
+    open
+DESCRIPTION
+    Open a path and return a file descriptor.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *filename, int flags, umode_t mode

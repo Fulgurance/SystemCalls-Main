@@ -1,0 +1,8 @@
+NAME
+    close_range
+DESCRIPTION
+    Close or mark a range of descriptors for closure.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, unsigned int max_fd, unsigned int flags

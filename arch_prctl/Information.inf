@@ -1,0 +1,6 @@
+NAME
+    arch_prctl
+DESCRIPTION
+    Query or change process or thread attributes.
+CATEGORY
+    Processes

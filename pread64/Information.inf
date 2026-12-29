@@ -1,0 +1,8 @@
+NAME
+    pread64
+DESCRIPTION
+    Read at a chosen file offset without moving the current position.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, char __user *buf, size_t count, loff_t pos

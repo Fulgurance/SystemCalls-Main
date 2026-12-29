@@ -1,0 +1,8 @@
+NAME
+    munmap
+DESCRIPTION
+    Release a memory mapping.
+CATEGORY
+    Memory
+ARGUMENTS
+    unsigned long addr, size_t len

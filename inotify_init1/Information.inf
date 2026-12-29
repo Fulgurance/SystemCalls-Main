@@ -1,0 +1,8 @@
+NAME
+    inotify_init1
+DESCRIPTION
+    Open a filesystem event queue.
+CATEGORY
+    Files
+ARGUMENTS
+    int flags

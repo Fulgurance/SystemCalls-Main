@@ -1,0 +1,8 @@
+NAME
+    lstat
+DESCRIPTION
+    Read file metadata such as size, ownership and permissions.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *filename, struct __old_kernel_stat __user *statbuf

@@ -1,0 +1,8 @@
+NAME
+    inotify_add_watch
+DESCRIPTION
+    Subscribe to changes on a path.
+CATEGORY
+    Files
+ARGUMENTS
+    int fd, const char __user *path, u32 mask

@@ -1,0 +1,8 @@
+NAME
+    fdatasync
+DESCRIPTION
+    Flush pending file data to storage.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd

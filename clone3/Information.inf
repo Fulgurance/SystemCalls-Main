@@ -1,0 +1,8 @@
+NAME
+    clone3
+DESCRIPTION
+    Create a task with selected resources shared.
+CATEGORY
+    Processes
+ARGUMENTS
+    struct clone_args __user *uargs, size_t size

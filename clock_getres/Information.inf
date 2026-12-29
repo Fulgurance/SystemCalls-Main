@@ -1,0 +1,8 @@
+NAME
+    clock_getres
+DESCRIPTION
+    Read a clock resolution.
+CATEGORY
+    System
+ARGUMENTS
+    clockid_t which_clock, struct __kernel_timespec __user *tp

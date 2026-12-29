@@ -1,0 +1,8 @@
+NAME
+    landlock_add_rule
+DESCRIPTION
+    Add a rule to a Landlock ruleset.
+CATEGORY
+    Processes
+ARGUMENTS
+    int ruleset_fd, enum landlock_rule_type rule_type, const void __user *rule_attr, __u32 flags

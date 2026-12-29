@@ -1,0 +1,8 @@
+NAME
+    poll
+DESCRIPTION
+    Wait for file descriptors to become ready.
+CATEGORY
+    Communication
+ARGUMENTS
+    struct pollfd __user *ufds, unsigned int nfds, int timeout

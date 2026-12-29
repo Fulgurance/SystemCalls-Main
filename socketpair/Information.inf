@@ -1,0 +1,8 @@
+NAME
+    socketpair
+DESCRIPTION
+    Create two connected sockets.
+CATEGORY
+    Communication
+ARGUMENTS
+    int, int, int, int __user *

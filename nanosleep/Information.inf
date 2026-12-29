@@ -1,0 +1,8 @@
+NAME
+    nanosleep
+DESCRIPTION
+    Pause a thread for a specified time.
+CATEGORY
+    System
+ARGUMENTS
+    struct __kernel_timespec __user *rqtp, struct __kernel_timespec __user *rmtp

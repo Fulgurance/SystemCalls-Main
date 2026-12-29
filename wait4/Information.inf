@@ -1,0 +1,12 @@
+NAME
+    wait4
+DESCRIPTION
+    Wait for a child to change state and optionally report resource usage.
+CATEGORY
+    Processes
+ARGUMENTS
+    pid_t pid, int __user *stat_addr, int options, struct rusage __user *ru
+EXAMPLES
+    Make can wait for a compiler to finish.
+RELATED
+    waitid

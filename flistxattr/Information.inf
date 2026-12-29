@@ -1,0 +1,8 @@
+NAME
+    flistxattr
+DESCRIPTION
+    List extended attribute names.
+CATEGORY
+    Files
+ARGUMENTS
+    int fd, char __user *list, size_t size

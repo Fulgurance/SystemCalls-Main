@@ -1,0 +1,6 @@
+NAME
+    rt_sigreturn
+DESCRIPTION
+    Restore execution after a signal handler.
+CATEGORY
+    Processes

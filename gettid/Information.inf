@@ -1,0 +1,6 @@
+NAME
+    gettid
+DESCRIPTION
+    Read the current thread ID.
+CATEGORY
+    Processes

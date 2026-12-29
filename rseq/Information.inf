@@ -1,0 +1,8 @@
+NAME
+    rseq
+DESCRIPTION
+    Register a thread area for restartable sequences.
+CATEGORY
+    Processes
+ARGUMENTS
+    struct rseq __user *rseq, uint32_t rseq_len, int flags, uint32_t sig

@@ -1,0 +1,8 @@
+NAME
+    fcntl
+DESCRIPTION
+    Query or change descriptor properties or locks.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, unsigned int cmd, unsigned long arg

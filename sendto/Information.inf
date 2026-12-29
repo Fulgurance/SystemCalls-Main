@@ -1,0 +1,8 @@
+NAME
+    sendto
+DESCRIPTION
+    Send messages through a socket.
+CATEGORY
+    Communication
+ARGUMENTS
+    int, void __user *, size_t, unsigned, struct sockaddr __user *, int

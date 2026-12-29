@@ -1,0 +1,8 @@
+NAME
+    set_robust_list
+DESCRIPTION
+    Tell the kernel where to find locks held by this thread.
+CATEGORY
+    Processes
+ARGUMENTS
+    struct robust_list_head __user *head, size_t len

@@ -1,0 +1,8 @@
+NAME
+    mkdir
+DESCRIPTION
+    Create a directory.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *pathname, umode_t mode

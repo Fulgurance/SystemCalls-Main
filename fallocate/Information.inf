@@ -1,0 +1,8 @@
+NAME
+    fallocate
+DESCRIPTION
+    Reserve or manage space within a file.
+CATEGORY
+    Files
+ARGUMENTS
+    int fd, int mode, loff_t offset, loff_t len

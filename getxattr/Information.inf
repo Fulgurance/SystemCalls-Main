@@ -1,0 +1,8 @@
+NAME
+    getxattr
+DESCRIPTION
+    Read one extended attribute.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *path, const char __user *name, void __user *value, size_t size

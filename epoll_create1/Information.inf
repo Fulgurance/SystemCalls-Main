@@ -1,0 +1,8 @@
+NAME
+    epoll_create1
+DESCRIPTION
+    Create a queue for descriptor readiness events.
+CATEGORY
+    Communication
+ARGUMENTS
+    int flags

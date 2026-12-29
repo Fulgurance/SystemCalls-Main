@@ -1,0 +1,8 @@
+NAME
+    timerfd_settime
+DESCRIPTION
+    Set or disarm a timer on a descriptor.
+CATEGORY
+    System
+ARGUMENTS
+    int ufd, int flags, const struct __kernel_itimerspec __user *utmr, struct __kernel_itimerspec __user *otmr

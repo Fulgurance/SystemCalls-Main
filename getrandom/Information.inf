@@ -1,0 +1,8 @@
+NAME
+    getrandom
+DESCRIPTION
+    Obtain random bytes from the kernel.
+CATEGORY
+    System
+ARGUMENTS
+    char __user *buf, size_t count, unsigned int flags

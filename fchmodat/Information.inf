@@ -1,0 +1,8 @@
+NAME
+    fchmodat
+DESCRIPTION
+    Change file permission bits.
+CATEGORY
+    Files
+ARGUMENTS
+    int dfd, const char __user *filename, umode_t mode

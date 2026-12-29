@@ -1,0 +1,6 @@
+NAME
+    geteuid
+DESCRIPTION
+    Read user identifiers of this process.
+CATEGORY
+    Processes

@@ -1,0 +1,8 @@
+NAME
+    unlink
+DESCRIPTION
+    Remove a directory entry.
+CATEGORY
+    Files
+ARGUMENTS
+    const char __user *pathname

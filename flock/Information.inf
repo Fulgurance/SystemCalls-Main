@@ -1,0 +1,8 @@
+NAME
+    flock
+DESCRIPTION
+    Acquire or release a lock on an open file.
+CATEGORY
+    Files
+ARGUMENTS
+    unsigned int fd, unsigned int cmd
